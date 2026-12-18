@@ -1,0 +1,33 @@
+.container {
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.createBtn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3498db;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.createBtn:hover {
+  background-color: #2980b9;
+}
+
+.empty {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  padding: 40px;
+}
